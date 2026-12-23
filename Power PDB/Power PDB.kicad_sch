@@ -4122,7 +4122,7 @@
 		)
 		(uuid "41c84862-0295-4387-a6d5-eaa6954cdfaa")
 	)
-	(text "Channel 4 & 3"
+	(text "Channel 3 & 4"
 		(exclude_from_sim no)
 		(at 71.374 265.938 0)
 		(effects
@@ -4262,6 +4262,12 @@
 			(justify left top)
 		)
 		(uuid "1527481f-002e-4890-b082-93ef9f997602")
+	)
+	(junction
+		(at 224.79 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "006aec05-b712-4431-a0d4-fdfe975f2922")
 	)
 	(junction
 		(at 298.45 121.92)
@@ -4414,12 +4420,6 @@
 		(uuid "4fc750ec-5949-44a1-a459-7f209f307d8d")
 	)
 	(junction
-		(at 224.79 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53c0370f-4e54-4252-95d1-3dbe2c3a6019")
-	)
-	(junction
 		(at 119.38 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4430,6 +4430,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a2f2910-31c4-478d-8c24-3709699b057e")
+	)
+	(junction
+		(at 224.79 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a49fbdc-bef0-4c09-a0c6-280ae8dd1288")
 	)
 	(junction
 		(at 88.9 60.96)
@@ -4450,16 +4456,16 @@
 		(uuid "6a866b81-4c79-49e1-8b46-830a807adb22")
 	)
 	(junction
+		(at 369.57 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6bea7118-0c7a-46e8-97ec-f6bdb2ef0226")
+	)
+	(junction
 		(at 55.88 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "703e52ff-b850-403d-bafa-60b2a0087c29")
-	)
-	(junction
-		(at 224.79 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7425903a-9a3e-48a3-ba93-3e0fbea0e7ac")
 	)
 	(junction
 		(at 104.14 125.73)
@@ -4484,6 +4490,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8176fccd-87dc-49d1-b6a9-4c2445089851")
+	)
+	(junction
+		(at 224.79 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83efb053-8c7f-4996-a1f3-37b28aca5b0e")
 	)
 	(junction
 		(at 303.53 104.14)
@@ -4540,6 +4552,12 @@
 		(uuid "a260c894-5859-42ad-82fe-b11a997f75af")
 	)
 	(junction
+		(at 369.57 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4313125-c496-4878-a265-ad575ffabd87")
+	)
+	(junction
 		(at 55.88 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4556,12 +4574,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b17ed112-5610-46eb-8b1b-d8ae2c4560df")
-	)
-	(junction
-		(at 224.79 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bcfb29a8-63ac-4710-92f8-727961f4cb7f")
 	)
 	(junction
 		(at 237.49 53.34)
@@ -4719,6 +4731,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 181.61) (xy 224.79 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03432a25-ebc6-4b2c-ad36-cd8b1ffc1084")
+	)
+	(wire
+		(pts
 			(xy 224.79 53.34) (xy 224.79 55.88)
 		)
 		(stroke
@@ -4776,6 +4798,16 @@
 			(type default)
 		)
 		(uuid "09b03b3d-b3ee-4831-8acf-b76341e20720")
+	)
+	(wire
+		(pts
+			(xy 222.25 45.72) (xy 224.79 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aa3156c-6aad-49d1-a38b-11f793cdc260")
 	)
 	(wire
 		(pts
@@ -5249,6 +5281,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 181.61) (xy 214.63 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2e3fff-1bec-498c-a9d3-245508d2a66e")
+	)
+	(wire
+		(pts
 			(xy 111.76 60.96) (xy 111.76 66.04)
 		)
 		(stroke
@@ -5316,16 +5358,6 @@
 			(type default)
 		)
 		(uuid "41dad07c-41c8-4abe-b41a-88e1da848ea8")
-	)
-	(wire
-		(pts
-			(xy 213.36 181.61) (xy 224.79 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4268eecc-6037-4dea-9cce-33c29b777eb5")
 	)
 	(wire
 		(pts
@@ -5489,6 +5521,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 114.3) (xy 224.79 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af48816-885f-4040-99c5-417e8b9d2208")
+	)
+	(wire
+		(pts
 			(xy 55.88 171.45) (xy 55.88 173.99)
 		)
 		(stroke
@@ -5509,16 +5551,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 45.72) (xy 224.79 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e98bb27-7744-4221-a209-3d9b317f5e95")
-	)
-	(wire
-		(pts
 			(xy 248.92 114.3) (xy 261.62 114.3)
 		)
 		(stroke
@@ -5536,6 +5568,16 @@
 			(type default)
 		)
 		(uuid "60497096-d980-49ab-9477-b75954c02b0b")
+	)
+	(wire
+		(pts
+			(xy 213.36 45.72) (xy 214.63 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d8886a-8b13-4836-b773-246095753192")
 	)
 	(wire
 		(pts
@@ -5636,6 +5678,16 @@
 			(type default)
 		)
 		(uuid "6b37de33-36d1-46f4-b843-7e7b16992950")
+	)
+	(wire
+		(pts
+			(xy 213.36 114.3) (xy 214.63 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d297a3e-61a8-41e8-85dc-9674a1ed7e06")
 	)
 	(wire
 		(pts
@@ -6059,6 +6111,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 123.19) (xy 369.57 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9506a2fc-bb31-40dc-b763-d809012b50ea")
+	)
+	(wire
+		(pts
 			(xy 303.53 104.14) (xy 303.53 116.84)
 		)
 		(stroke
@@ -6086,6 +6148,16 @@
 			(type default)
 		)
 		(uuid "9a466e72-db7b-4856-a1c4-baa2f911e389")
+	)
+	(wire
+		(pts
+			(xy 363.22 190.5) (xy 369.57 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c0b20e2-feb8-4933-b6c6-8458533ee363")
 	)
 	(wire
 		(pts
@@ -6259,6 +6331,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 190.5) (xy 369.57 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad5d3410-ecfc-445b-a7c9-b705fbf3d92e")
+	)
+	(wire
+		(pts
 			(xy 374.65 106.68) (xy 374.65 109.22)
 		)
 		(stroke
@@ -6276,16 +6358,6 @@
 			(type default)
 		)
 		(uuid "ad9b13f0-786e-4712-adb1-45d5bebcb3cb")
-	)
-	(wire
-		(pts
-			(xy 213.36 114.3) (xy 224.79 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae1c36bc-613b-40a8-bac2-e289a9a750e2")
 	)
 	(wire
 		(pts
@@ -6459,6 +6531,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 76.2) (xy 124.46 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c09be2c3-885d-4b7b-a0a3-291f87d694fb")
+	)
+	(wire
+		(pts
 			(xy 144.78 140.97) (xy 144.78 154.94)
 		)
 		(stroke
@@ -6526,6 +6608,16 @@
 			(type default)
 		)
 		(uuid "c65cc541-1226-4855-b7a2-29e6c228a5a5")
+	)
+	(wire
+		(pts
+			(xy 369.57 181.61) (xy 369.57 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c694def9-665d-454a-ad5a-2ead688307ef")
 	)
 	(wire
 		(pts
@@ -6606,16 +6698,6 @@
 			(type default)
 		)
 		(uuid "d1480798-5e7f-4dde-9c45-d9025babebfe")
-	)
-	(wire
-		(pts
-			(xy 369.57 181.61) (xy 369.57 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3547a35-097b-4820-a0ec-842f35389ff3")
 	)
 	(wire
 		(pts
@@ -6746,6 +6828,16 @@
 			(type default)
 		)
 		(uuid "df3795c4-5284-4a3c-9e6f-e7fb043b0359")
+	)
+	(wire
+		(pts
+			(xy 363.22 123.19) (xy 369.57 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dffab80b-e23b-4fe6-8e74-92e3530e7308")
 	)
 	(wire
 		(pts
@@ -6929,13 +7021,13 @@
 	)
 	(wire
 		(pts
-			(xy 369.57 114.3) (xy 369.57 127)
+			(xy 369.57 114.3) (xy 369.57 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f8cbac1d-93bc-4c43-b448-1c02dd79bb94")
+		(uuid "f834df50-8c37-433d-a80a-7cba56eb560b")
 	)
 	(wire
 		(pts
@@ -7519,7 +7611,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 46.99 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7852,6 +7944,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 218.44 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "070905e9-b1af-495b-a9c0-10b5c962defd")
+		(property "Reference" "F13"
+			(at 218.44 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 5A, 32V"
+			(at 218.44 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 218.44 47.498 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 218.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57d19e7e-a29a-455c-8804-9c918bc86d63")
+		)
+		(pin "2"
+			(uuid "465d534f-cc83-458c-a82e-bc4ab15245e3")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 86.36 124.46 90)
 		(unit 1)
@@ -8035,25 +8206,25 @@
 		(dnp no)
 		(uuid "096e3789-253b-47c7-b472-a487b0fd7677")
 		(property "Reference" "C13"
-			(at 228.6 116.8399 0)
+			(at 221.615 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10uF"
-			(at 228.6 119.3799 0)
+		(property "Value" "10uF 50V X7R"
+			(at 221.615 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -8996,7 +9167,7 @@
 		(fields_autoplaced yes)
 		(uuid "165bb3ac-4a92-4e46-938f-f221c0a38a20")
 		(property "Reference" "C23"
-			(at 252.73 184.1499 0)
+			(at 251.46 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9006,8 +9177,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 252.73 186.6899 0)
+		(property "Value" "100nF 50V"
+			(at 251.46 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9263,6 +9434,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 359.41 181.61 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1d1d894e-bfb9-48dc-850d-8300308fcdbc")
+		(property "Reference" "F11"
+			(at 359.41 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 2A, 32V"
+			(at 359.41 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 359.41 179.832 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 359.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3ff11af-ba8b-4e6b-bf38-313223dd440a")
+		)
+		(pin "2"
+			(uuid "43306f2b-d889-411c-98cd-9a62706e8789")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 133.35 144.78 0)
 		(unit 1)
@@ -9456,7 +9706,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 309.88 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -9856,7 +10106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PowerBoard:MountingHole_1.9mm_Adafruit460"
 			(at 158.75 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -11184,6 +11434,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 359.41 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43c5e847-3cd9-4dd5-8d08-6f3289380e0f")
+		(property "Reference" "F10"
+			(at 359.41 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 2A, 32V"
+			(at 359.41 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 359.41 116.078 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 359.41 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fd50d3a-01db-4187-8092-bbef385cf77d")
+		)
+		(pin "2"
+			(uuid "11368170-7884-4337-a824-de40a8af0afe")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "powerdist:TPS62933DRLR")
 		(at 276.86 55.88 0)
 		(unit 1)
@@ -11353,6 +11682,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 363.22 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "493443aa-a4ed-416a-9e4a-20b15dc08dd6")
+		(property "Reference" "#FLG02"
+			(at 363.22 125.095 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 363.22 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 363.22 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff006c4d-ef56-43a4-aecb-7054e510d298")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 224.79 124.46 0)
 		(unit 1)
@@ -11503,167 +11909,6 @@
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 240.03 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4b24ce4d-ae95-49d4-a66b-59fc37351b39")
-		(property "Reference" "R18"
-			(at 166.37 233.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 166.37 236.22 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 166.37 241.808 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 240.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bdbb6316-5aea-4e1d-90cb-2d779a4d83ad")
-		)
-		(pin "2"
-			(uuid "e7291687-ab74-46a1-99c6-4197f9cea8e2")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 359.41 181.61 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4cb331be-b198-4c80-8d6d-15421b8d2dec")
-		(property "Reference" "F11"
-			(at 359.41 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Blade fuse, MINI, 2A, 32V"
-			(at 359.41 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
-			(at 354.33 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 359.41 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 359.41 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16e43a94-ba41-4f04-9e25-8a9471b7699c")
-		)
-		(pin "2"
-			(uuid "51d825be-f7e0-4b51-a279-d71fab336cf1")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "F11")
 					(unit 1)
 				)
 			)
@@ -11849,6 +12094,108 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 166.37 240.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51af4a99-62f2-4daa-9c66-aaf9f49404ea")
+		(property "Reference" "F16"
+			(at 166.37 233.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.2A hold PTC, 30V"
+			(at 166.37 236.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 161.29 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 166.37 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206L020/30YR"
+			(at 166.37 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 166.37 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2b14b1b-6e5a-4071-af01-9c8b8bb17fd0")
+		)
+		(pin "2"
+			(uuid "c091ef37-fc84-4851-9623-fdd50b841921")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 309.88 237.49 0)
 		(unit 1)
@@ -11882,7 +12229,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 309.88 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -12106,7 +12453,7 @@
 		(fields_autoplaced yes)
 		(uuid "52bc26e2-8cd6-4f63-a683-a4581cb51187")
 		(property "Reference" "C7"
-			(at 252.73 48.2599 0)
+			(at 251.46 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12116,8 +12463,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 252.73 50.7999 0)
+		(property "Value" "100nF 50V"
+			(at 251.46 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12373,6 +12720,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 124.46 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b478d65-e6a4-407c-b92e-9a3a1c9465a9")
+		(property "Reference" "#FLG01"
+			(at 124.46 78.105 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 124.46 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 124.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ddcfcb1-5982-488a-a6bc-9d19baf3a92b")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "wago:2606-1104_020-000")
 		(at 124.46 226.06 0)
 		(unit 1)
@@ -12517,7 +12941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 46.99 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12863,25 +13287,23 @@
 		(fields_autoplaced yes)
 		(uuid "62231d8b-226b-4ef8-9828-97f82d913b1b")
 		(property "Reference" "C6"
-			(at 241.3 48.2599 0)
+			(at 237.49 55.245 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 241.3 50.7999 0)
+		(property "Value" "10uF 50V X7R"
+			(at 237.49 57.785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -13159,7 +13581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -13748,87 +14170,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 359.41 114.3 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7079b405-9985-402d-854e-f5a4f390b05e")
-		(property "Reference" "F10"
-			(at 359.41 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Blade fuse, MINI, 2A, 32V"
-			(at 359.41 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
-			(at 364.49 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 359.41 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 359.41 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5e071d8-f5d8-4062-8b41-5e06b21b8cb4")
-		)
-		(pin "2"
-			(uuid "3056434b-af67-463b-87a1-32e5061348eb")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "F10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 224.79 185.42 0)
 		(unit 1)
@@ -13840,25 +14181,25 @@
 		(dnp no)
 		(uuid "71195ebf-5397-408f-a780-de9e7e4e8ee4")
 		(property "Reference" "C21"
-			(at 228.6 184.1499 0)
+			(at 221.615 184.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10uF"
-			(at 228.6 186.6899 0)
+		(property "Value" "10uF 50V X7R"
+			(at 221.615 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -15469,6 +15810,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 218.44 114.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91ab255a-9e3d-48df-8d47-c8adf4f46281")
+		(property "Reference" "F14"
+			(at 218.44 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 5A, 32V"
+			(at 218.44 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 218.44 116.078 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 218.44 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8311f759-8cd0-4427-bcab-b69197b166dd")
+		)
+		(pin "2"
+			(uuid "ac8945fe-4a75-4962-9129-a7108b353c7e")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 298.45 64.77 0)
 		(unit 1)
@@ -15547,6 +15967,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 218.44 181.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98702351-f01c-40d4-9368-88d9907dd6b5")
+		(property "Reference" "F15"
+			(at 218.44 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 5A, 32V"
+			(at 218.44 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 218.44 183.388 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 218.44 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43105ae6-6eaf-40b3-8229-fcfb1735b7ba")
+		)
+		(pin "2"
+			(uuid "e738905d-227e-4205-aa42-5aefe3b0d5cf")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 248.92 118.11 0)
 		(unit 1)
@@ -15559,7 +16058,7 @@
 		(fields_autoplaced yes)
 		(uuid "9eb45896-d423-4529-b68e-997656c16ff6")
 		(property "Reference" "C15"
-			(at 252.73 116.8399 0)
+			(at 251.46 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15569,8 +16068,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 252.73 119.3799 0)
+		(property "Value" "100nF 50V"
+			(at 251.46 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15663,25 +16162,23 @@
 		(fields_autoplaced yes)
 		(uuid "9f19505e-e2e2-469c-97bb-fed0a43d1b30")
 		(property "Reference" "C14"
-			(at 241.3 116.8399 0)
+			(at 237.49 123.825 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 241.3 119.3799 0)
+		(property "Value" "10uF 50V X7R"
+			(at 237.49 126.365 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -15833,86 +16330,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 356.87 45.72 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a202aac7-1834-4c57-94ca-b1b7c8150d0b")
-		(property "Reference" "F9"
-			(at 357.378 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Blade fuse, MINI, 3A, 32V"
-			(at 357.378 52.07 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
-			(at 351.79 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 356.87 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04ed8dd3-e70a-4140-b1fc-f2f8373a8ed8")
-		)
-		(pin "2"
-			(uuid "6ebb8cf4-c056-40b7-8e8c-6f15fa383534")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "F9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 106.68 76.2 90)
 		(unit 1)
@@ -16022,7 +16439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 281.94 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -17045,25 +17462,23 @@
 		(fields_autoplaced yes)
 		(uuid "b3933208-8fed-4e27-b9c4-b354011a4b48")
 		(property "Reference" "C22"
-			(at 241.3 184.1499 0)
+			(at 237.49 191.135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 241.3 186.6899 0)
+		(property "Value" "10uF 50V X7R"
+			(at 237.49 193.675 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -17532,6 +17947,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 356.87 45.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd1f2486-a541-4d56-ba58-52e242648c49")
+		(property "Reference" "F9"
+			(at 357.378 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Blade fuse, MINI, 3A, 32V"
+			(at 357.378 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PowerBoard:01530008Z Fuse Holder"
+			(at 356.87 43.942 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 356.87 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "456676a1-a435-434e-a844-537f88b099a7")
+		)
+		(pin "2"
+			(uuid "f6ee93e1-e275-4c99-987f-e9205b8901de")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "F9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 313.69 189.23 270)
 		(unit 1)
@@ -17756,7 +18250,7 @@
 				)
 			)
 		)
-		(property "Value" "12uH"
+		(property "Value" "10uH"
 			(at 308.61 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18374,7 +18868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 46.99 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -18739,6 +19233,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 363.22 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "deb322cb-024c-48f6-a2ac-370a53d82c0e")
+		(property "Reference" "#FLG03"
+			(at 363.22 192.405 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 363.22 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 363.22 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06b5a09f-230e-4c2e-9b20-3eb49e868562")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 224.79 55.88 0)
 		(unit 1)
@@ -19021,7 +19592,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PowerBoard:MountingHole_1.9mm_Adafruit460"
 			(at 160.02 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -19075,25 +19646,25 @@
 		(dnp no)
 		(uuid "ee043e6b-0c15-432a-b832-ed9a25c5decf")
 		(property "Reference" "C5"
-			(at 228.6 48.2599 0)
+			(at 221.615 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "10uF"
-			(at 228.6 50.7999 0)
+		(property "Value" "10uF 50V X7R"
+			(at 221.615 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
@@ -19266,8 +19837,8 @@
 				)
 			)
 		)
-		(property "Value" "1A hold PTC"
-			(at 227.33 241.808 90)
+		(property "Value" "1.1A hold PTC, 16V"
+			(at 225.425 241.808 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19300,6 +19871,28 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 227.33 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206L110/16"
+			(at 227.33 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
 			(at 227.33 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -19517,7 +20110,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
 			(at 46.99 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -19750,5 +20343,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
