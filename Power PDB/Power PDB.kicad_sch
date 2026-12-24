@@ -8969,7 +8969,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 379.73 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12256,7 +12256,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4294f422-21b6-4096-bef4-34cf46185332")
-		(property "Reference" "L4"
+		(property "Reference" "L3"
 			(at 308.61 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12384,7 +12384,7 @@
 		(instances
 			(project "new"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "L4")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -13549,7 +13549,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 382.27 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13832,7 +13832,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 179.07 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -19011,7 +19011,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 382.27 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -20334,7 +20334,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 243.84 236.22 0)
 			(hide yes)
 			(show_name no)

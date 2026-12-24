@@ -5,6 +5,10 @@ Qty per board,Part number,Manufacturer,Designators,What it is
 4,EEUFR1V102,Panasonic,C1-C4,"1000uF 35V, 12.5x20mm, 5mm pitch"
 4,5010,Keystone,"TP1,TP12,TP13,TP14",Red test point
 2,5011,Keystone,"TP2,TP3",Black test point
+1,PJ-007,Same Sky,J5,LiDAR 12V barrel jack
+2,87520-0010BLF,Amphenol,"J6,J7",USB-A port (OAK-D outputs)
+1,2.54mm 1x2 female header,any,J8,5V breakout socket
+1,B2B-XH-A(LF)(SN),JST,J9,"Voltmeter connector, 2-pin XH"
 8,0287030.PXCN,Littelfuse,fuses for F1-F8,30A ATO fuse
 3,0297005.WXNV,Littelfuse,fuses for F13-F15,5A MINI fuse
 1,0297003.WXNV,Littelfuse,fuse for F9,3A MINI fuse

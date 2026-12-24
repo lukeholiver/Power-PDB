@@ -10111,7 +10111,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13483,7 +13483,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22520,7 +22520,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29835,7 +29835,7 @@
 		(at 84.149999 79.6 180)
 		(descr "Inductor, Wuerth, XHMI-6060, 6.65x6.45x5.8mm, (https://www.we-online.com/components/products/datasheet/74439346068.pdf)")
 		(tags "Würth SMT")
-		(property "Reference" "L4"
+		(property "Reference" "L3"
 			(at 0 4.25 0)
 			(layer "F.SilkS")
 			(uuid "1ee6ada6-1027-4977-adb6-43fc736a225e")
@@ -30883,7 +30883,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31290,7 +31290,7 @@
 				)
 			)
 		)
-		(property "Assembly" "JLCPCB"
+		(property "Assembly" "Hand"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
