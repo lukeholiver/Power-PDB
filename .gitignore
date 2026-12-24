@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# KiCad backups and autosaves
+*-backups/
+_autosave-*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*-save.pro
+*-save.kicad_pcb
+
+# KiCad lock files and temporary files
+*.lck
+~*
+\#auto_saved_files\#
+fp-info-cache
+*-cache.lib
+*-rescue.lib
+
+# KiCad per-user window and view settings
+*.kicad_prl
+
+# Generated reports
+*-erc.rpt
+*-drc.rpt
+ERC.rpt
+DRC.rpt

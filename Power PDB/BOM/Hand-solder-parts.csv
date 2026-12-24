@@ -1,0 +1,11 @@
+Qty per board,Part number,Manufacturer,Designators,What it is
+4,2606-1104/020-000,WAGO,"J1,J3,J4,J12",Motor lever terminals
+8,3557-2,Keystone,F1-F8,"ATO fuse holder, 30A"
+6,01530008Z,Littelfuse,"F9,F10,F11,F13,F14,F15",MINI fuse holder
+4,EEUFR1V102,Panasonic,C1-C4,"1000uF 35V, 12.5x20mm, 5mm pitch"
+4,5010,Keystone,"TP1,TP12,TP13,TP14",Red test point
+2,5011,Keystone,"TP2,TP3",Black test point
+8,0287030.PXCN,Littelfuse,fuses for F1-F8,30A ATO fuse
+3,0297005.WXNV,Littelfuse,fuses for F13-F15,5A MINI fuse
+1,0297003.WXNV,Littelfuse,fuse for F9,3A MINI fuse
+2,0297002.WXNV,Littelfuse,"fuses for F10,F11",2A MINI fuse
