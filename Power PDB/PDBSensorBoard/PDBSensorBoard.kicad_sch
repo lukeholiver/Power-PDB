@@ -1,0 +1,26 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid d49659fc-7935-42ed-a513-20b01b606d08)
+	(paper "A4")
+	(lib_symbols)
+	(text "PDB Sensor Board - Claude is working in this schematic (2026-12-27)"
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc6cefa0-d13b-4044-8cb9-2384ac43d820")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
