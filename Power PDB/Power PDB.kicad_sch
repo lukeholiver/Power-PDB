@@ -4330,6 +4330,12 @@
 		(uuid "225336c1-528c-42eb-81f7-9a5ead29f7b7")
 	)
 	(junction
+		(at 224.79 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2303b6ed-c008-4742-8f68-0e7ee81978c2")
+	)
+	(junction
 		(at 237.49 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4358,6 +4364,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2b66f0d5-5a1e-4f52-8a45-551387ea996e")
+	)
+	(junction
+		(at 344.17 171.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fb7274b-a6ab-4851-83e2-d05f1d8deb44")
 	)
 	(junction
 		(at 369.57 114.3)
@@ -4474,6 +4486,12 @@
 		(uuid "75775188-97ed-4f66-b17f-2fc6c5682076")
 	)
 	(junction
+		(at 344.17 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7791b08e-c84e-46d1-a920-786d045b76a2")
+	)
+	(junction
 		(at 104.14 184.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4514,6 +4532,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "980d2869-eea0-46c4-a58e-c8d58e51dc68")
+	)
+	(junction
+		(at 369.57 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a02b4ee-ee9a-4f4b-8c9f-28ffa74561bc")
 	)
 	(junction
 		(at 55.88 184.15)
@@ -4574,6 +4598,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b17ed112-5610-46eb-8b1b-d8ae2c4560df")
+	)
+	(junction
+		(at 369.57 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb88b699-c813-4f90-8dd5-ae056e23705b")
 	)
 	(junction
 		(at 237.49 53.34)
@@ -4648,6 +4678,12 @@
 		(uuid "e5ace1de-cf91-4b38-b8e0-72c11ff608d2")
 	)
 	(junction
+		(at 344.17 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e763cb25-0aa7-44a3-981b-c441733b85a5")
+	)
+	(junction
 		(at 326.39 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4666,10 +4702,10 @@
 		(uuid "f4d6fe8d-4eea-4529-83bc-11aa2e3d7bc8")
 	)
 	(junction
-		(at 224.79 53.34)
+		(at 367.03 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f600603e-b434-46f1-ac7b-c45c4862ef78")
+		(uuid "f631f7a2-189a-4f8f-93f7-1fd3888d6b2d")
 	)
 	(no_connect
 		(at 261.62 119.38)
@@ -4748,6 +4784,16 @@
 			(type default)
 		)
 		(uuid "05458782-3f6b-47db-bc0b-8d4cb3a844a2")
+	)
+	(wire
+		(pts
+			(xy 344.17 31.75) (xy 344.17 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05ea716c-ccf2-46e5-a811-b09e1409aaaa")
 	)
 	(wire
 		(pts
@@ -5261,13 +5307,13 @@
 	)
 	(wire
 		(pts
-			(xy 374.65 96.52) (xy 382.27 96.52)
+			(xy 356.87 31.75) (xy 358.14 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3be2f2b7-aec0-40c5-a952-c9ab4b418f4d")
+		(uuid "3b98b76a-f2ec-41b5-ab1a-4d480e90acda")
 	)
 	(wire
 		(pts
@@ -5391,6 +5437,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 100.33) (xy 369.57 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48536f98-b9ad-4e45-98fd-9e413f096d83")
+	)
+	(wire
+		(pts
 			(xy 39.37 78.74) (xy 39.37 67.31)
 		)
 		(stroke
@@ -5481,6 +5537,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 96.52) (xy 382.27 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a535d2-a2cd-4f5a-ba46-92ae15a22ff2")
+	)
+	(wire
+		(pts
 			(xy 49.53 257.81) (xy 63.5 257.81)
 		)
 		(stroke
@@ -5511,6 +5577,16 @@
 	)
 	(wire
 		(pts
+			(xy 349.25 167.64) (xy 344.17 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59ccfdce-19c8-4d7c-972f-176ccf282c4d")
+	)
+	(wire
+		(pts
 			(xy 49.53 233.68) (xy 49.53 231.14)
 		)
 		(stroke
@@ -5528,6 +5604,16 @@
 			(type default)
 		)
 		(uuid "5af48816-885f-4040-99c5-417e8b9d2208")
+	)
+	(wire
+		(pts
+			(xy 349.25 100.33) (xy 344.17 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b4c603e-a91b-4e03-9917-d2b9636d0ea4")
 	)
 	(wire
 		(pts
@@ -5891,6 +5977,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 100.33) (xy 358.14 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ac8406-1ddd-4c78-bc9f-08b14826fc46")
+	)
+	(wire
+		(pts
 			(xy 292.1 181.61) (xy 298.45 181.61)
 		)
 		(stroke
@@ -6221,6 +6317,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 167.64) (xy 369.57 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a23ad7cc-ccef-4970-a004-992333b86c95")
+	)
+	(wire
+		(pts
 			(xy 86.36 111.76) (xy 97.79 111.76)
 		)
 		(stroke
@@ -6228,6 +6334,16 @@
 			(type default)
 		)
 		(uuid "a2c3259b-dcab-40a2-a882-04894619db82")
+	)
+	(wire
+		(pts
+			(xy 369.57 163.83) (xy 369.57 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d1240e-a53a-4b16-aee6-ed5dc237a825")
 	)
 	(wire
 		(pts
@@ -6331,6 +6447,16 @@
 	)
 	(wire
 		(pts
+			(xy 367.03 31.75) (xy 367.03 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad226e63-0f5e-4c8e-ab83-a2d5d5ce47c0")
+	)
+	(wire
+		(pts
 			(xy 369.57 190.5) (xy 369.57 194.31)
 		)
 		(stroke
@@ -6421,6 +6547,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 167.64) (xy 358.14 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b23e5de2-c172-4351-b37d-e3238a2d1ac2")
+	)
+	(wire
+		(pts
 			(xy 382.27 99.06) (xy 382.27 96.52)
 		)
 		(stroke
@@ -6428,16 +6564,6 @@
 			(type default)
 		)
 		(uuid "b33980cb-716e-4258-943a-a72074113766")
-	)
-	(wire
-		(pts
-			(xy 373.38 163.83) (xy 382.27 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4adaae0-b2f8-4522-8525-52e94efd596a")
 	)
 	(wire
 		(pts
@@ -6458,6 +6584,16 @@
 			(type default)
 		)
 		(uuid "b7167220-a941-4e29-8a96-16687e664d54")
+	)
+	(wire
+		(pts
+			(xy 349.25 31.75) (xy 344.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b768ddc5-a963-4993-8ce0-fe8f4ba8db2a")
 	)
 	(wire
 		(pts
@@ -6488,6 +6624,16 @@
 			(type default)
 		)
 		(uuid "ba7a5717-e47e-4cec-bc96-e706bbc20068")
+	)
+	(wire
+		(pts
+			(xy 344.17 167.64) (xy 344.17 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb00a141-1fa0-4bb5-a59c-82ad04fb01e8")
 	)
 	(wire
 		(pts
@@ -6641,6 +6787,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 96.52) (xy 369.57 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c95e438f-c635-484a-abd1-f6531d954ee8")
+	)
+	(wire
+		(pts
 			(xy 254 124.46) (xy 261.62 124.46)
 		)
 		(stroke
@@ -6751,6 +6907,16 @@
 	)
 	(wire
 		(pts
+			(xy 369.57 163.83) (xy 382.27 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8822c5e-db89-43d5-bec7-78fa5c897015")
+	)
+	(wire
+		(pts
 			(xy 106.68 76.2) (xy 111.76 76.2)
 		)
 		(stroke
@@ -6831,6 +6997,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 31.75) (xy 367.03 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df925851-9787-4c3d-9609-21d5a733cc01")
+	)
+	(wire
+		(pts
 			(xy 363.22 123.19) (xy 369.57 123.19)
 		)
 		(stroke
@@ -6901,6 +7077,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 100.33) (xy 369.57 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4ec596c-91b5-403e-9434-49aaa7cabd55")
+	)
+	(wire
+		(pts
 			(xy 144.78 154.94) (xy 151.13 154.94)
 		)
 		(stroke
@@ -6928,6 +7114,16 @@
 			(type default)
 		)
 		(uuid "e95abddb-09f2-42f4-89e5-bc6dbfaefc50")
+	)
+	(wire
+		(pts
+			(xy 344.17 100.33) (xy 344.17 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecd5150d-3dd0-498f-9946-04c6bb5e15a7")
 	)
 	(wire
 		(pts
@@ -7764,7 +7960,7 @@
 			(uuid "34c71673-8ed3-4080-a590-fca5ca7a7a6c")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C2")
 					(unit 1)
@@ -7911,7 +8107,7 @@
 			(uuid "87950aa8-7104-4799-927c-09fa2d91b114")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C20")
 					(unit 1)
@@ -8114,7 +8310,7 @@
 			(uuid "ecb0bce4-f4ba-420a-9003-5da581be83fd")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D1")
 					(unit 1)
@@ -8226,7 +8422,7 @@
 			(uuid "465d534f-cc83-458c-a82e-bc4ab15245e3")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F13")
 					(unit 1)
@@ -8363,7 +8559,7 @@
 			(uuid "0554ba96-dbc2-4c57-926c-b228cb34e2d0")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D5")
 					(unit 1)
@@ -8442,7 +8638,7 @@
 			(uuid "83fbae8b-341b-43f1-845f-b62f013bdc93")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP9")
 					(unit 1)
@@ -8589,7 +8785,7 @@
 			(uuid "a0544d0c-db53-4481-8ea9-8136d334acd1")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C13")
 					(unit 1)
@@ -8726,7 +8922,7 @@
 			(uuid "eb85210a-3cf7-4aac-adf3-5ae122dd3adf")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D4")
 					(unit 1)
@@ -8805,7 +9001,7 @@
 			(uuid "6300c57e-78fb-4e4a-bd91-73b339a37a77")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP5")
 					(unit 1)
@@ -8883,7 +9079,7 @@
 			(uuid "efecf04c-be62-4b70-96bf-e412390c428c")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR033")
 					(unit 1)
@@ -9012,7 +9208,7 @@
 			(uuid "6298a892-5ef7-45f0-aa1e-c3b2ddad052e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J5")
 					(unit 1)
@@ -9127,7 +9323,7 @@
 			(uuid "f10fc591-1a0f-48b8-9de4-8aefe040e1fd")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F4")
 					(unit 1)
@@ -9273,7 +9469,7 @@
 			(uuid "63c092e7-e706-4f97-9214-a8975401e6c8")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C26")
 					(unit 1)
@@ -9352,7 +9548,7 @@
 			(uuid "ee09859b-04e7-4557-bd51-bab96ce35c2e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP11")
 					(unit 1)
@@ -9499,7 +9695,7 @@
 			(uuid "71dee4c1-e98f-438b-a8e0-e3af58ae1a1d")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C28")
 					(unit 1)
@@ -9577,7 +9773,7 @@
 			(uuid "5a2680ed-3541-436d-8512-96a976de6391")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR040")
 					(unit 1)
@@ -9725,7 +9921,7 @@
 			(uuid "3ebd5aac-ac8c-4930-ab8f-d16d6044581a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C23")
 					(unit 1)
@@ -9862,7 +10058,7 @@
 			(uuid "45c25a9a-fbf5-49c1-af10-c48d7eb8e4fc")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D6")
 					(unit 1)
@@ -9977,7 +10173,7 @@
 			(uuid "ab8977d0-c72d-4667-9af5-607dda1415d9")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F1")
 					(unit 1)
@@ -10089,7 +10285,7 @@
 			(uuid "43306f2b-d889-411c-98cd-9a62706e8789")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F11")
 					(unit 1)
@@ -10120,7 +10316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 135.89 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10164,7 +10360,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10197,7 +10393,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 133.35 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10215,7 +10411,7 @@
 			(uuid "227da66b-0509-4246-a419-0b8484398c65")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R17")
 					(unit 1)
@@ -10291,7 +10487,7 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H3")
 					(unit 1)
@@ -10322,7 +10518,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 135.89 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10366,7 +10562,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10399,7 +10595,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 133.35 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10417,7 +10613,7 @@
 			(uuid "edc3a2f1-f7df-4130-ae25-c93ffcf5d398")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R16")
 					(unit 1)
@@ -10495,7 +10691,7 @@
 			(uuid "ede09e88-7787-4756-858a-e957422af6da")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR038")
 					(unit 1)
@@ -10526,7 +10722,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 88.9 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10570,7 +10766,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 86.36 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10603,7 +10799,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 86.36 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10621,7 +10817,7 @@
 			(uuid "38c5f3e0-141f-4f6c-a3f3-d0f2ce03c808")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R14")
 					(unit 1)
@@ -10736,9 +10932,134 @@
 			(uuid "0cdda3b9-2bd5-42bb-a160-1ea1a0ba2a9a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 353.06 31.75 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "244369a2-d286-43a1-92b7-a32654f5422e")
+		(property "Reference" "R18"
+			(at 355.2825 28.2576 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 355.2825 25.7176 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 353.06 33.528 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F5101T5E"
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C27834"
+			(at 353.06 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbc66bfb-a4c9-474d-b696-079b2dbafdf3")
+		)
+		(pin "2"
+			(uuid "3405a27a-427b-4670-888c-f4d072ac0ff0")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10812,9 +11133,145 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 361.95 100.33 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29acb03e-8665-45e4-af88-b57a0ccb6693")
+		(property "Reference" "D11"
+			(at 365.4425 95.8851 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 365.4425 93.3451 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0805G"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3141c4cf-76ca-4009-9afc-a4bd297c73ab")
+		)
+		(pin "1"
+			(uuid "0013ed5a-8e13-46d9-b645-202acd906380")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -11014,7 +11471,7 @@
 			(uuid "0a3a1476-f57c-4fb0-8859-ba924ea70b49")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "U2")
 					(unit 1)
@@ -11024,7 +11481,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 373.38 163.83 0)
+		(at 369.57 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11033,9 +11490,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2b02b78c-a934-4959-b4e7-a4300b2e878f")
-		(property "Reference" "#PWR083"
-			(at 373.38 170.18 0)
+		(uuid "2ce21d8c-e87c-4a56-9b48-00939053975b")
+		(property "Reference" "#PWR032"
+			(at 369.57 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11046,7 +11503,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 373.38 168.91 0)
+			(at 369.57 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11056,7 +11513,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 373.38 163.83 0)
+			(at 369.57 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11067,7 +11524,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 163.83 0)
+			(at 369.57 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11078,7 +11535,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 373.38 163.83 0)
+			(at 369.57 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11089,12 +11546,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "59b6159c-b730-4ac7-b91d-c39b53504457")
+			(uuid "8cde21c8-2244-4ee5-82c5-dd480e07a1ab")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "#PWR083")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -11123,7 +11580,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 88.9 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11167,7 +11624,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 86.36 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11200,7 +11657,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 86.36 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11218,7 +11675,7 @@
 			(uuid "ddaa9273-8de8-464d-a918-25af6b96abfa")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R13")
 					(unit 1)
@@ -11355,7 +11812,7 @@
 			(uuid "b2ebef4e-2140-40ce-b45b-772d97e99ac2")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D7")
 					(unit 1)
@@ -11467,7 +11924,7 @@
 			(uuid "e855487e-1a58-4264-b369-61a86457732b")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP1")
 					(unit 1)
@@ -11546,7 +12003,7 @@
 			(uuid "fe520751-d34d-4541-9142-32b9e90a8483")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP6")
 					(unit 1)
@@ -11661,7 +12118,7 @@
 			(uuid "2b9e4c13-c9ee-44c1-b191-d56fd2845a8f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F3")
 					(unit 1)
@@ -11740,7 +12197,7 @@
 			(uuid "2852b83f-eefa-495d-86c7-e2516ae8e943")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H7")
 					(unit 1)
@@ -11771,7 +12228,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 40.64 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +12272,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 38.1 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11848,7 +12305,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 38.1 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11866,7 +12323,7 @@
 			(uuid "92653c57-8688-4fb0-ac24-a746d166c436")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R11")
 					(unit 1)
@@ -11944,7 +12401,7 @@
 			(uuid "7c976647-8818-44ca-b013-ec0d383d6b15")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR082")
 					(unit 1)
@@ -12092,7 +12549,7 @@
 			(uuid "3ce5301a-0610-4197-8502-34738d2c7bdc")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C25")
 					(unit 1)
@@ -12237,7 +12694,7 @@
 			(uuid "1b83a36a-b993-4ba7-a570-31ade92dd4fb")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R2")
 					(unit 1)
@@ -12382,7 +12839,7 @@
 			(uuid "8c16349d-1f4f-4691-815b-719d0fe7fffc")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "L3")
 					(unit 1)
@@ -12494,7 +12951,7 @@
 			(uuid "11368170-7884-4337-a824-de40a8af0afe")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F10")
 					(unit 1)
@@ -12696,7 +13153,7 @@
 			(uuid "4e23efcd-1221-4d3a-851e-34f6df679ae6")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "U1")
 					(unit 1)
@@ -12773,7 +13230,7 @@
 			(uuid "ff006c4d-ef56-43a4-aecb-7054e510d298")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#FLG02")
 					(unit 1)
@@ -12851,87 +13308,9 @@
 			(uuid "32fd1dd6-8eb7-41ba-90b5-eccea0443c6f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 374.65 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4a04dd69-3194-4b2b-ac58-6e08df10bf23")
-		(property "Reference" "#PWR072"
-			(at 374.65 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 374.65 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 374.65 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 374.65 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 374.65 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "105981b7-c573-4317-861e-a1e212da0d50")
-		)
-		(instances
-			(project "new"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -13007,7 +13386,7 @@
 			(uuid "1a9653cf-0850-4b03-ae0f-1eee46ffd551")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR071")
 					(unit 1)
@@ -13152,7 +13531,7 @@
 			(uuid "69120500-2952-422b-b490-9d524d9de5fb")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R9")
 					(unit 1)
@@ -13276,7 +13655,7 @@
 			(uuid "c091ef37-fc84-4851-9623-fdd50b841921")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F16")
 					(unit 1)
@@ -13352,7 +13731,7 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H4")
 					(unit 1)
@@ -13464,7 +13843,7 @@
 			(uuid "8b7a6a13-aaeb-4157-8c93-3c78743d1104")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP2")
 					(unit 1)
@@ -13598,7 +13977,7 @@
 			(uuid "62ab9351-d27e-4576-b8de-3a6e1d858e92")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J6")
 					(unit 1)
@@ -13746,7 +14125,7 @@
 			(uuid "30392350-fc71-4c9a-ba59-cbc3bea4ff2d")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C7")
 					(unit 1)
@@ -13872,7 +14251,7 @@
 			(uuid "031ba705-9c3e-43d4-ba08-b88720bd97bb")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J9")
 					(unit 1)
@@ -14009,7 +14388,7 @@
 			(uuid "fc797312-5ed9-4b39-98e8-a2e114f38cbe")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D2")
 					(unit 1)
@@ -14086,7 +14465,7 @@
 			(uuid "9ddcfcb1-5982-488a-a6bc-9d19baf3a92b")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#FLG01")
 					(unit 1)
@@ -14232,7 +14611,7 @@
 			(uuid "bab39a53-2778-4c86-955c-bd0d6a95fc0f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J3")
 					(unit 1)
@@ -14345,7 +14724,7 @@
 			(uuid "b1ea9bf1-5616-46b9-8d95-2284eb7a9fde")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C1")
 					(unit 1)
@@ -14492,7 +14871,7 @@
 			(uuid "f7b86afa-f955-4506-8a7b-ff11a4ed632b")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C12")
 					(unit 1)
@@ -14570,7 +14949,7 @@
 			(uuid "39923ac4-3ae0-4a44-aa80-12b15a19de7e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR045")
 					(unit 1)
@@ -14718,7 +15097,7 @@
 			(uuid "fbc60ff4-8819-4384-8170-4ce9d2398f97")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C8")
 					(unit 1)
@@ -14864,7 +15243,7 @@
 			(uuid "d7d3d383-fdf3-435a-99de-9a085aeb0bb2")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C6")
 					(unit 1)
@@ -15001,7 +15380,7 @@
 			(uuid "ea1ecb72-30ef-4c1b-9f0b-34910b91ef47")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D9")
 					(unit 1)
@@ -15079,7 +15458,7 @@
 			(uuid "172527da-1b13-4c50-a94a-a59ec7e36e95")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR044")
 					(unit 1)
@@ -15155,7 +15534,7 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H1")
 					(unit 1)
@@ -15302,7 +15681,7 @@
 			(uuid "9504dcb0-cac2-4a22-a76e-d66d48b18ead")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C10")
 					(unit 1)
@@ -15333,7 +15712,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 88.9 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15377,7 +15756,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 86.36 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -15410,7 +15789,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 86.36 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -15428,7 +15807,7 @@
 			(uuid "80905f56-7288-4f55-821b-a1ed28bdfe0a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R15")
 					(unit 1)
@@ -15506,7 +15885,7 @@
 			(uuid "f99c8f56-d7b8-45fa-b2b3-2038b0c2f8d4")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR043")
 					(unit 1)
@@ -15654,7 +16033,7 @@
 			(uuid "acd7a5f8-ece8-4684-9685-9e891798c4fe")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R4")
 					(unit 1)
@@ -15765,7 +16144,7 @@
 			(uuid "ea90c171-8ec6-4f1c-82ee-73f54a523fee")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP13")
 					(unit 1)
@@ -15910,7 +16289,7 @@
 			(uuid "2aae4f36-fa59-4b46-95ef-1d8c69684d4e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R5")
 					(unit 1)
@@ -16057,7 +16436,7 @@
 			(uuid "a4d29f74-3667-40a2-b1c0-bb8515ce51b2")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C21")
 					(unit 1)
@@ -16204,7 +16583,7 @@
 			(uuid "7865960d-b1ed-4b68-ad00-6dceb0c88046")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C18")
 					(unit 1)
@@ -16349,7 +16728,7 @@
 			(uuid "1fd2136b-180d-4f52-8612-790cd0107aae")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J12")
 					(unit 1)
@@ -16464,7 +16843,7 @@
 			(uuid "32a6a332-c015-484f-9835-25baa1fdbf80")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F7")
 					(unit 1)
@@ -16579,7 +16958,7 @@
 			(uuid "2c35a033-46b6-4e2c-bad1-a30f3ca8b48e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F6")
 					(unit 1)
@@ -16690,7 +17069,7 @@
 			(uuid "63a58a43-519b-4d9f-af48-f6b3ed626ff4")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP12")
 					(unit 1)
@@ -16769,7 +17148,7 @@
 			(uuid "182ce580-e8e3-4fc3-9eed-7e733388b996")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP10")
 					(unit 1)
@@ -16847,7 +17226,7 @@
 			(uuid "f9eaadf0-226f-4509-93a6-b1ea5e085c6e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#FLG08")
 					(unit 1)
@@ -16994,7 +17373,7 @@
 			(uuid "61b510fa-afbb-4d1d-a99c-7be3639548f4")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C27")
 					(unit 1)
@@ -17142,7 +17521,7 @@
 			(uuid "811e3c0f-1c87-4e37-bb97-a22267dfad05")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R1")
 					(unit 1)
@@ -17290,7 +17669,7 @@
 			(uuid "40ee382d-8ae9-4758-8ade-060b23043609")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R7")
 					(unit 1)
@@ -17427,7 +17806,7 @@
 			(uuid "587157b0-95cc-4ce2-80df-f97bce7228d0")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D8")
 					(unit 1)
@@ -17506,7 +17885,7 @@
 			(uuid "7b79d560-f3a0-4cfe-8d48-f47536ddd5d8")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP8")
 					(unit 1)
@@ -17652,7 +18031,7 @@
 			(uuid "d31118d2-94c5-4f73-a30e-5e5efc153474")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C9")
 					(unit 1)
@@ -17733,7 +18112,7 @@
 			(uuid "e5994282-a082-4234-b8a9-98adc93a9776")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "NT1")
 					(unit 1)
@@ -17811,7 +18190,7 @@
 			(uuid "ba4e3817-6a69-4f3a-b232-e1387e0d3ec7")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR042")
 					(unit 1)
@@ -17956,7 +18335,7 @@
 			(uuid "c2c765d6-dd30-406b-bc70-49ae6b707108")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R3")
 					(unit 1)
@@ -18067,7 +18446,7 @@
 			(uuid "e2a0e237-8390-4099-8c06-3db87e94e7ce")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP14")
 					(unit 1)
@@ -18179,7 +18558,7 @@
 			(uuid "ac8945fe-4a75-4962-9129-a7108b353c7e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F14")
 					(unit 1)
@@ -18257,7 +18636,7 @@
 			(uuid "9ac38e6d-4d04-4dba-aeae-d5e25ce05368")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR041")
 					(unit 1)
@@ -18369,7 +18748,7 @@
 			(uuid "e738905d-227e-4205-aa42-5aefe3b0d5cf")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F15")
 					(unit 1)
@@ -18517,7 +18896,7 @@
 			(uuid "9371e55b-10c1-407c-9002-5773d762d02d")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C15")
 					(unit 1)
@@ -18663,7 +19042,7 @@
 			(uuid "7a4b62c8-9ab1-4cb1-b56b-169ee3b779f7")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C14")
 					(unit 1)
@@ -18741,7 +19120,7 @@
 			(uuid "239b4b90-5620-4532-bb0a-00468b1a3462")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR030")
 					(unit 1)
@@ -18850,7 +19229,7 @@
 			(uuid "464c55f9-69d4-4fff-bfe0-b2adc648bd0e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP3")
 					(unit 1)
@@ -18926,7 +19305,7 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H2")
 					(unit 1)
@@ -19060,7 +19439,7 @@
 			(uuid "61826d0e-20fc-4401-ae47-75904e61c16e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J7")
 					(unit 1)
@@ -19207,7 +19586,7 @@
 			(uuid "7522bd05-374f-4aa1-8685-9ee52ba38c63")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C29")
 					(unit 1)
@@ -19354,7 +19733,7 @@
 			(uuid "e97180bb-d0ef-4182-acaf-840d9319bceb")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C19")
 					(unit 1)
@@ -19469,7 +19848,7 @@
 			(uuid "32289be7-dde6-4347-acdd-4afc8cf20351")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F2")
 					(unit 1)
@@ -19671,7 +20050,7 @@
 			(uuid "1e8794ed-913c-4ad7-be88-c363ee2b23ab")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "U3")
 					(unit 1)
@@ -19749,7 +20128,7 @@
 			(uuid "98ef88f3-7297-48ee-9320-2fc79b26ef7f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR037")
 					(unit 1)
@@ -19780,7 +20159,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 40.64 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19824,7 +20203,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 38.1 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -19857,7 +20236,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 38.1 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -19875,7 +20254,7 @@
 			(uuid "bebd5c20-8518-4766-a1c1-9057a1dd077a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R12")
 					(unit 1)
@@ -20023,7 +20402,7 @@
 			(uuid "18ab4547-54ed-4d36-aff5-1ddc3b9df133")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C16")
 					(unit 1)
@@ -20102,7 +20481,7 @@
 			(uuid "02f76276-fc08-444a-bbbf-25984d752110")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H8")
 					(unit 1)
@@ -20248,7 +20627,7 @@
 			(uuid "813794dd-54d0-4818-8026-3bcab650cae1")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C22")
 					(unit 1)
@@ -20374,7 +20753,7 @@
 			(uuid "b790df7a-60aa-4446-86ef-32ee9eeff1c2")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J8")
 					(unit 1)
@@ -20452,9 +20831,145 @@
 			(uuid "f5f195ff-4c03-460d-a0de-2600f8a5e741")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 361.95 167.64 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba39ddca-1325-4ca7-8fab-1583739b3f57")
+		(property "Reference" "D12"
+			(at 365.4425 163.1951 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 365.4425 160.6551 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0805G"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 361.95 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4cb6b8d2-127c-478b-a467-ba0d4b2ea813")
+		)
+		(pin "1"
+			(uuid "24c001d6-4677-4512-8522-d81e4d8e8f0b")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -20531,7 +21046,7 @@
 			(uuid "6d563bce-7ebc-473d-b527-a807a5291807")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP7")
 					(unit 1)
@@ -20643,7 +21158,7 @@
 			(uuid "f6ee93e1-e275-4c99-987f-e9205b8901de")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F9")
 					(unit 1)
@@ -20788,7 +21303,7 @@
 			(uuid "103636b1-a65b-4bf5-85f4-77cba87da974")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R8")
 					(unit 1)
@@ -20935,7 +21450,7 @@
 			(uuid "5578d5b5-08be-487e-b6b8-fef9b04076d8")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C11")
 					(unit 1)
@@ -21080,7 +21595,7 @@
 			(uuid "199b8bd8-6259-4ece-8295-27b65d0f7711")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "L1")
 					(unit 1)
@@ -21225,7 +21740,7 @@
 			(uuid "a7a01a2a-d131-4306-bf2c-5b9cbc3ffe3c")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "L2")
 					(unit 1)
@@ -21370,7 +21885,7 @@
 			(uuid "910b642d-8284-4105-83d0-1f399ebce380")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R6")
 					(unit 1)
@@ -21516,7 +22031,7 @@
 			(uuid "87a334e8-efd1-41c4-b552-20f23a9bba9d")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J4")
 					(unit 1)
@@ -21594,7 +22109,7 @@
 			(uuid "dcb389ae-66e8-4230-b3ab-9defcf2434c0")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR036")
 					(unit 1)
@@ -21740,7 +22255,7 @@
 			(uuid "49ee6cef-7581-44a1-8d3f-2899c070792c")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "J1")
 					(unit 1)
@@ -21853,7 +22368,7 @@
 			(uuid "98290559-2130-423e-a153-7e04f72437cf")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C3")
 					(unit 1)
@@ -21931,9 +22446,395 @@
 			(uuid "e86b3343-75c6-4924-b6ee-1ed92a03aa15")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 353.06 167.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d718bcfe-00da-4fb3-b494-8873fe97d0f1")
+		(property "Reference" "R20"
+			(at 355.2825 164.1476 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2k"
+			(at 355.2825 161.6076 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 353.06 169.418 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1201T5E"
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17379"
+			(at 353.06 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cfea679-6f27-4501-b132-08b78e4cce28")
+		)
+		(pin "2"
+			(uuid "76618f0b-a713-4ec1-949f-406e70d28305")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 353.06 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da0d7b4a-2eb8-4a9e-aa82-cd90be47fa97")
+		(property "Reference" "R19"
+			(at 355.2825 96.8376 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2k"
+			(at 355.2825 94.2976 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 353.06 102.108 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1201T5E"
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17379"
+			(at 353.06 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd7a2d1f-7687-460a-aa1a-18494debdddd")
+		)
+		(pin "2"
+			(uuid "d203c75d-5604-4296-a648-6ff7b7a8199f")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 361.95 31.75 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "db1e7d2e-fff0-436c-94bf-13a1572da597")
+		(property "Reference" "D10"
+			(at 365.4425 27.3051 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LED"
+			(at 365.4425 24.7651 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0805G"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2297"
+			(at 361.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a8fa5ee2-858d-459f-bc21-665b0f5543b0")
+		)
+		(pin "1"
+			(uuid "2a459551-5ef2-4fb1-8026-f2e98ef83cc6")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -21962,7 +22863,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "7.5k"
+		(property "Value" "5.1k"
 			(at 40.64 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22006,7 +22907,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F7501T5E"
+		(property "MPN" "0805W8F5101T5E"
 			(at 38.1 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -22039,7 +22940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17807"
+		(property "LCSC" "C27834"
 			(at 38.1 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -22057,7 +22958,7 @@
 			(uuid "2c10d078-2eba-47f5-b994-72d95df6c04e")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "R10")
 					(unit 1)
@@ -22135,7 +23036,7 @@
 			(uuid "04e848cf-0d56-4576-9a0b-6298fe47e408")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#FLG07")
 					(unit 1)
@@ -22212,7 +23113,7 @@
 			(uuid "06b5a09f-230e-4c2e-9b20-3eb49e868562")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#FLG03")
 					(unit 1)
@@ -22290,7 +23191,7 @@
 			(uuid "c4fa6155-9c30-4ffb-b0e2-ef0230b4279a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR028")
 					(unit 1)
@@ -22368,7 +23269,7 @@
 			(uuid "d90bc4dc-82f1-47b1-ba8b-c7ccae37163f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR039")
 					(unit 1)
@@ -22505,7 +23406,7 @@
 			(uuid "0c07c356-afb4-4a8a-b5b8-80e39f7f3a4f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "D3")
 					(unit 1)
@@ -22581,7 +23482,7 @@
 			)
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "H6")
 					(unit 1)
@@ -22728,7 +23629,7 @@
 			(uuid "8bee20e1-c735-4fc4-8cb1-bc65a46eb8b6")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C5")
 					(unit 1)
@@ -22807,9 +23708,87 @@
 			(uuid "30589f4b-c8e6-428d-9957-c3453c72466a")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 369.57 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef6c0d46-bfd2-4029-9fa1-1e74650bef17")
+		(property "Reference" "#PWR01"
+			(at 369.57 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 369.57 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 369.57 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 369.57 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 369.57 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54e3989d-ebc9-4fb0-8d8c-c950648fc50f")
+		)
+		(instances
+			(project "Power PDB"
+				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -22931,7 +23910,7 @@
 			(uuid "b5869515-75a8-4c6e-8b29-b8c8d782a16c")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F12")
 					(unit 1)
@@ -23046,7 +24025,7 @@
 			(uuid "c3de69e4-e15d-42ed-ad68-da35ae432f1f")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "F8")
 					(unit 1)
@@ -23159,7 +24138,7 @@
 			(uuid "64ec9a4d-0516-4c85-a44f-204c2164347d")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C4")
 					(unit 1)
@@ -23237,7 +24216,7 @@
 			(uuid "b21dc4a1-4b46-425a-a0ef-d33b798367a0")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR081")
 					(unit 1)
@@ -23383,7 +24362,7 @@
 			(uuid "638962b6-d1da-4e63-afd8-10c83a01c1f2")
 		)
 		(instances
-			(project "new"
+			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "C17")
 					(unit 1)
@@ -23396,4 +24375,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )
