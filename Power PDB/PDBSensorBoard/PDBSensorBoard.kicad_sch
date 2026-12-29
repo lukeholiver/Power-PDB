@@ -289,6 +289,189 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x02_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Socket"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
@@ -3458,7 +3641,7 @@
 		)
 		(uuid "15a8ad0d-dfa6-4e10-a908-8b97993f9e34")
 	)
-	(text "0.1% parts because the drop from +BAT to a motor channel may be only tens of mV. Zero the rest in firmware with motors off."
+	(text "1% parts: calibrate each input against a multimeter once, then zero +BAT vs the motor channels (motors off) before each run."
 		(exclude_from_sim no)
 		(at 15.24 176.53 0)
 		(effects
@@ -3502,7 +3685,7 @@
 		)
 		(uuid "422cac31-d548-4f25-b5b4-de05ec02c84a")
 	)
-	(text "12V (TP12)"
+	(text "Drivetrain CH pad"
 		(exclude_from_sim no)
 		(at 147.32 135.89 0)
 		(effects
@@ -3579,7 +3762,7 @@
 		)
 		(uuid "90c76633-ce48-455e-a5cf-c9b37b321a87")
 	)
-	(text "J1 pin 2 = +5V, pin 1 = GND. Connect GND only here: never to PDB -BAT."
+	(text "J1 matches PDB J8: pin 1 = +5V, pin 2 = GND. Connect GND only here: never to PDB -BAT."
 		(exclude_from_sim no)
 		(at 15.24 87.63 0)
 		(effects
@@ -3711,7 +3894,7 @@
 		)
 		(uuid "fdd92db9-34cd-4c2e-b09c-8525cb69b15e")
 	)
-	(text "Drivetrain CH pad"
+	(text "12V (TP12)"
 		(exclude_from_sim no)
 		(at 114.3 135.89 0)
 		(effects
@@ -3823,12 +4006,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "677ea249-eade-4e2b-a19d-8ce7cb82f439")
-	)
-	(junction
-		(at 270.51 40.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69e569e2-99c6-4771-a045-70fde557fbde")
 	)
 	(junction
 		(at 180.34 215.9)
@@ -4067,7 +4244,7 @@
 		(uuid "c8f5a400-080d-4f51-bf53-f9589ac0e4ee")
 	)
 	(no_connect
-		(at 243.84 63.5)
+		(at 294.64 73.66)
 		(uuid "d5b06a9c-36e4-4e01-8dbd-21e5612bcb74")
 	)
 	(no_connect
@@ -4075,7 +4252,7 @@
 		(uuid "d614ba35-11c3-4d4b-aae0-91541306ae62")
 	)
 	(no_connect
-		(at 243.84 66.04)
+		(at 294.64 76.2)
 		(uuid "dffa0cd2-116b-4652-9536-1cfa346e485f")
 	)
 	(no_connect
@@ -4352,6 +4529,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 66.04) (xy 241.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30abf841-23de-48c2-b6d8-b240eb1cfc56")
+	)
+	(wire
+		(pts
 			(xy 223.52 55.88) (xy 223.52 58.42)
 		)
 		(stroke
@@ -4532,16 +4719,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 76.2) (xy 299.72 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49bf2e61-74a7-499b-8932-9862b7814100")
-	)
-	(wire
-		(pts
 			(xy 210.82 147.32) (xy 210.82 149.86)
 		)
 		(stroke
@@ -4579,16 +4756,6 @@
 			(type default)
 		)
 		(uuid "52399a44-1a6e-45c0-8e6b-001376249b11")
-	)
-	(wire
-		(pts
-			(xy 294.64 73.66) (xy 299.72 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "537e453c-8c3e-49e1-944f-95d35b28f643")
 	)
 	(wire
 		(pts
@@ -5682,6 +5849,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 63.5) (xy 241.3 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdbfa303-4af0-4a2b-9b24-8a098d9aefd0")
+	)
+	(wire
+		(pts
 			(xy 381 175.26) (xy 391.16 175.26)
 		)
 		(stroke
@@ -5740,6 +5917,16 @@
 		)
 		(uuid "2404ff1f-d022-46a5-80de-27ea4f2f7967")
 	)
+	(label "LED_ALERT"
+		(at 241.3 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2ce93c8c-fa7f-40c8-bd7d-3ddcbd48eac6")
+	)
 	(label "T_AIR"
 		(at 355.6 180.34 180)
 		(effects
@@ -5761,7 +5948,7 @@
 		(uuid "2f6171b4-20c5-4932-8cc5-12cba2db6bbb")
 	)
 	(label "V_12V"
-		(at 156.21 147.32 0)
+		(at 123.19 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5840,6 +6027,16 @@
 		)
 		(uuid "6882eb9e-9ac7-41c6-baac-127c3eb6cf23")
 	)
+	(label "LED_STATUS"
+		(at 241.3 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "73060957-e140-479c-8f7f-b9ba4a605772")
+	)
 	(label "T_FUSE"
 		(at 132.08 215.9 0)
 		(effects
@@ -5851,7 +6048,7 @@
 		(uuid "7698fbf4-5465-4366-842f-24587ebe198b")
 	)
 	(label "V_DRIVE"
-		(at 123.19 147.32 0)
+		(at 156.21 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5990,26 +6187,6 @@
 		)
 		(uuid "e1fef6fc-c375-4e7d-9a0a-5cbe2433da05")
 	)
-	(label "LED_ALERT"
-		(at 299.72 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e42c5014-3ed1-44a1-88ca-f41949a37f3f")
-	)
-	(label "LED_STATUS"
-		(at 299.72 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9711779-06f5-480c-b544-8f782bc56b1e")
-	)
 	(label "T_LUGS"
 		(at 60.96 250.19 0)
 		(effects
@@ -6101,7 +6278,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 104.5 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6144,6 +6321,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 111.76 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 111.76 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 111.76 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 111.76 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "453b4107-b14e-46de-b97e-327e7b277f6a")
 		)
@@ -6152,7 +6373,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R6")
 					(unit 1)
 				)
@@ -6229,7 +6450,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR012")
 					(unit 1)
 				)
@@ -6257,7 +6478,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 170.54 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,6 +6521,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 177.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 177.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 177.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 177.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a874f155-7596-46f5-b782-265d495fb6dc")
 		)
@@ -6308,7 +6573,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R10")
 					(unit 1)
 				)
@@ -6385,7 +6650,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -6462,7 +6727,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR051")
 					(unit 1)
 				)
@@ -6490,7 +6755,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 203.56 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6533,6 +6798,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 210.82 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 210.82 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 210.82 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "383b210f-b57e-4c23-9ca6-65d2bf7f91ef")
 		)
@@ -6541,7 +6850,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R12")
 					(unit 1)
 				)
@@ -6614,6 +6923,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 361.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 361.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 361.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d3c8c59-afe1-456f-ba9b-5239f09d420b")
 		)
@@ -6622,7 +6975,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C17")
 					(unit 1)
 				)
@@ -6693,6 +7046,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 38.1 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 38.1 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 38.1 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 38.1 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "54cc1081-aa91-4c71-97e1-95f750147e69")
 		)
@@ -6701,7 +7098,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R24")
 					(unit 1)
 				)
@@ -6778,7 +7175,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR011")
 					(unit 1)
 				)
@@ -6851,6 +7248,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6325a462-6e28-4774-b1bd-229957f1d073")
 		)
@@ -6859,7 +7300,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C18")
 					(unit 1)
 				)
@@ -6887,7 +7328,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 185.65 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6930,6 +7371,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 177.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 177.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 177.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 177.8 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45df4ae4-b9fb-4d85-bfdd-cae809121d38")
 		)
@@ -6938,7 +7423,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R9")
 					(unit 1)
 				)
@@ -7009,6 +7494,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 165.1 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44074378-61b4-4aa7-a48b-9250ee214310")
 		)
@@ -7017,7 +7546,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J5")
 					(unit 1)
 				)
@@ -7080,6 +7609,50 @@
 			)
 		)
 		(property "Description" "ESP32-S3-DevKitC-1, from espressif/kicad-libraries (CC-BY-SA 4.0 with design exception)"
+			(at 269.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C41376161"
+			(at 269.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HC-PM254-8.5H-1x22PZ (2 sockets)"
+			(at 269.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HCTL"
+			(at 269.24 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
 			(at 269.24 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7224,7 +7797,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "U4")
 					(unit 1)
 				)
@@ -7297,7 +7870,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "H2")
 					(unit 1)
 				)
@@ -7370,7 +7943,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "H3")
 					(unit 1)
 				)
@@ -7447,7 +8020,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -7524,7 +8097,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR018")
 					(unit 1)
 				)
@@ -7601,7 +8174,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR039")
 					(unit 1)
 				)
@@ -7678,7 +8251,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR033")
 					(unit 1)
 				)
@@ -7755,7 +8328,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR021")
 					(unit 1)
 				)
@@ -7828,7 +8401,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "H1")
 					(unit 1)
 				)
@@ -7856,7 +8429,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 145.96 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7899,6 +8472,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17630"
+			(at 142.24 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E"
+			(at 142.24 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 142.24 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 142.24 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a72d3fcd-f5d3-4d39-89b4-1feae12a7658")
 		)
@@ -7907,7 +8524,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R21")
 					(unit 1)
 				)
@@ -7980,6 +8597,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 199.39 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 199.39 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 199.39 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 199.39 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6dbdce1a-84e9-4d6f-a9b8-3cc8dd28a84a")
 		)
@@ -7988,7 +8649,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C13")
 					(unit 1)
 				)
@@ -8061,6 +8722,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 199.39 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 199.39 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 199.39 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 199.39 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1b730e4-ce47-4ab1-a637-7332acceb6f4")
 		)
@@ -8069,7 +8774,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C16")
 					(unit 1)
 				)
@@ -8140,6 +8845,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673"
+			(at 317.5 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F4701T5E"
+			(at 317.5 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 317.5 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 317.5 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "32579c97-0437-4370-9149-7b287bdd8e78")
 		)
@@ -8148,7 +8897,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R19")
 					(unit 1)
 				)
@@ -8225,7 +8974,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR010")
 					(unit 1)
 				)
@@ -8264,7 +9013,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 			(at 218.44 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -8297,6 +9046,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C318884"
+			(at 213.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TS-1187A-B-A-B"
+			(at 213.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 213.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 213.36 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aed9f78b-25f7-466d-8ba2-434b25dc97ef")
 		)
@@ -8305,7 +9098,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "SW1")
 					(unit 1)
 				)
@@ -8376,6 +9169,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 191.77 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 191.77 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 191.77 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 191.77 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45bdee43-eeab-4a8a-ac45-245928cadfd3")
 		)
@@ -8384,7 +9221,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R15")
 					(unit 1)
 				)
@@ -8455,6 +9292,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 165.1 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 165.1 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 165.1 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 165.1 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "22db278e-645e-4c33-8fe7-c05f2310907f")
 		)
@@ -8463,7 +9344,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J8")
 					(unit 1)
 				)
@@ -8540,7 +9421,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR017")
 					(unit 1)
 				)
@@ -8613,6 +9494,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 77.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5e269d2-d896-4fe9-9d30-7f79a5971e01")
 		)
@@ -8621,7 +9546,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C2")
 					(unit 1)
 				)
@@ -8698,7 +9623,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR054")
 					(unit 1)
 				)
@@ -8775,7 +9700,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR050")
 					(unit 1)
 				)
@@ -8852,7 +9777,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -8929,7 +9854,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR019")
 					(unit 1)
 				)
@@ -8948,7 +9873,7 @@
 		(dnp no)
 		(uuid "489f9670-9a9d-4ec7-9374-c55ddcbee25c")
 		(property "Reference" "C4"
-			(at 226.06 60.96 0)
+			(at 226.06 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8959,7 +9884,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 226.06 63.5 0)
+			(at 226.06 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9002,6 +9927,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 223.52 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 223.52 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 223.52 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 223.52 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8d2e0232-cd7b-4b8e-855c-7ca44fae1332")
 		)
@@ -9010,7 +9979,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C4")
 					(unit 1)
 				)
@@ -9087,8 +10056,134 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 22.86 57.15 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4cd6fc10-8298-42ae-a4f1-d4d46ac61671")
+		(property "Reference" "J1"
+			(at 15.24 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "5V IN"
+			(at 15.24 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49661"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2.54-1*2PFemale"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOOMELE"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 22.86 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ffa9441c-eeb3-42b1-af80-1185ec4a1a8c")
+		)
+		(pin "2"
+			(uuid "7c492aff-6ffb-4774-bf2a-ecf223cc907c")
+		)
+		(instances
+			(project "PDBSensorBoard"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9164,7 +10259,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR052")
 					(unit 1)
 				)
@@ -9241,7 +10336,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#FLG02")
 					(unit 1)
 				)
@@ -9314,7 +10409,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "H4")
 					(unit 1)
 				)
@@ -9385,6 +10480,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c5be3ffb-5665-4209-8da5-e45147b4b2ff")
 		)
@@ -9393,87 +10532,8 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 22.86 59.69 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b57483b-0641-45cf-b122-e75f9cc42149")
-		(property "Reference" "J1"
-			(at 16.42 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "5V IN"
-			(at 18.19 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 22.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 22.86 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ca0d6cf-cd32-46fe-bdf8-10d333fe61b2")
-		)
-		(pin "2"
-			(uuid "9092ccec-ed80-4cb2-a98c-678c2698d029")
-		)
-		(instances
-			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
-					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -9545,6 +10605,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 120.65 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 120.65 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 120.65 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 120.65 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74f9b1ee-6b4c-4329-a227-e159d25a9fa4")
 		)
@@ -9553,7 +10657,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C7")
 					(unit 1)
 				)
@@ -9626,6 +10730,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 57.15 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 57.15 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 57.15 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 57.15 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0fadd87d-2a37-4cdf-b8f7-399055885211")
 		)
@@ -9634,7 +10782,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C14")
 					(unit 1)
 				)
@@ -9705,6 +10853,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C37593"
+			(at 370.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADS1115IDGSR"
+			(at 370.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 370.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 370.84 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1769abd1-4552-4e72-b317-c2c5fc98fb96")
 		)
@@ -9737,7 +10929,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "U3")
 					(unit 1)
 				)
@@ -9765,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 137.52 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,6 +11000,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 144.78 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 144.78 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 144.78 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 144.78 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82d454a0-7f40-45f0-9ada-04618e453ff2")
 		)
@@ -9816,7 +11052,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R8")
 					(unit 1)
 				)
@@ -9893,7 +11129,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR042")
 					(unit 1)
 				)
@@ -9964,6 +11200,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17513"
+			(at 172.72 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1001T5E"
+			(at 172.72 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 172.72 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 172.72 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e9fb482-73ca-4ae3-8239-c6f4c2242aac")
 		)
@@ -9972,8 +11252,133 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 58.42 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6712b53f-10fc-448f-b41f-bd3d72d4189c")
+		(property "Reference" "C1"
+			(at 59.055 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF 6.3V"
+			(at 59.055 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 59.385 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 58.42 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ccb1a8fd-0c7f-4ea6-88aa-6326b57e7cad")
+		)
+		(pin "2"
+			(uuid "f2d8285b-bd69-420e-870d-b9085e15ecb2")
+		)
+		(instances
+			(project "PDBSensorBoard"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -10000,7 +11405,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 86.59 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,6 +11448,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 78.74 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 78.74 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 78.74 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 78.74 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28bb479a-49d4-4ba9-89d6-f2299097c7c9")
 		)
@@ -10051,7 +11500,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R3")
 					(unit 1)
 				)
@@ -10128,7 +11577,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR037")
 					(unit 1)
 				)
@@ -10199,6 +11648,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 22.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 22.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 22.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 22.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6ddb307-bb9d-4cf3-b5bf-45939e5c7094")
 		)
@@ -10207,7 +11700,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J3")
 					(unit 1)
 				)
@@ -10278,6 +11771,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 180.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 180.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 180.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 180.34 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e5f8888d-c568-4749-92fc-0fb76840a1b0")
 		)
@@ -10286,7 +11823,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R29")
 					(unit 1)
 				)
@@ -10363,7 +11900,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -10440,7 +11977,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -10511,6 +12048,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C37593"
+			(at 370.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADS1115IDGSR"
+			(at 370.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 370.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 370.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "528862c4-fbdb-41ab-844b-f2a3756b3f72")
 		)
@@ -10543,7 +12124,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "U2")
 					(unit 1)
 				)
@@ -10614,6 +12195,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5405b7c6-a092-4d45-b542-7ead661edcee")
 		)
@@ -10622,7 +12247,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R18")
 					(unit 1)
 				)
@@ -10699,7 +12324,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR016")
 					(unit 1)
 				)
@@ -10776,7 +12401,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR014")
 					(unit 1)
 				)
@@ -10853,7 +12478,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR015")
 					(unit 1)
 				)
@@ -10930,7 +12555,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR035")
 					(unit 1)
 				)
@@ -11001,6 +12626,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 109.22 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 109.22 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 109.22 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 109.22 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "17911bea-a7e8-433f-9b70-cbe711eedf7a")
 		)
@@ -11009,7 +12678,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R28")
 					(unit 1)
 				)
@@ -11086,7 +12755,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR044")
 					(unit 1)
 				)
@@ -11163,7 +12832,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -11236,6 +12905,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 299.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A106KAYNNNE"
+			(at 299.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 299.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 299.72 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b4e578d-4695-454b-b2a8-0b061daafda1")
 		)
@@ -11244,89 +12957,8 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 58.42 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "938683a8-6e92-401e-9549-18363bc350e9")
-		(property "Reference" "C1"
-			(at 60.96 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF 16V"
-			(at 60.96 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
-			(at 59.385 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 58.42 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea36e739-e260-44bc-95ef-aa05d7d075f4")
-		)
-		(pin "2"
-			(uuid "22f492d2-5185-4683-b37b-d17bf854f076")
-		)
-		(instances
-			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -11396,6 +13028,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 120.65 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 120.65 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 120.65 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 120.65 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d93fdad1-2cd6-4da2-a037-d9f1e61c6913")
 		)
@@ -11404,7 +13080,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R14")
 					(unit 1)
 				)
@@ -11481,7 +13157,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR049")
 					(unit 1)
 				)
@@ -11558,7 +13234,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -11635,7 +13311,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR043")
 					(unit 1)
 				)
@@ -11708,6 +13384,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 219.71 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 219.71 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 219.71 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 219.71 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f1098a5-ff47-47d7-9381-90fc2a7a27ff")
 		)
@@ -11716,7 +13436,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C10")
 					(unit 1)
 				)
@@ -11787,6 +13507,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C37593"
+			(at 370.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADS1115IDGSR"
+			(at 370.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 370.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 370.84 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e22b73b-24c3-435d-ba94-25bcf143d001")
 		)
@@ -11819,7 +13583,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "U1")
 					(unit 1)
 				)
@@ -11896,7 +13660,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -11924,7 +13688,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 53.57 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11967,6 +13731,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 45.72 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 45.72 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 45.72 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 45.72 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9c96ac6a-d4fa-46db-9cc2-97900f883044")
 		)
@@ -11975,7 +13783,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R1")
 					(unit 1)
 				)
@@ -12052,7 +13860,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR013")
 					(unit 1)
 				)
@@ -12129,7 +13937,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -12200,6 +14008,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 120.65 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 120.65 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 120.65 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 120.65 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "076a77a9-c804-4b3a-8838-3050a059160c")
 		)
@@ -12208,7 +14060,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R17")
 					(unit 1)
 				)
@@ -12236,7 +14088,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 38.46 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12279,6 +14131,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 45.72 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 45.72 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 45.72 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 45.72 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82a8d272-779b-49e3-830e-787dc3b3ff95")
 		)
@@ -12287,7 +14183,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R2")
 					(unit 1)
 				)
@@ -12364,7 +14260,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -12441,7 +14337,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR036")
 					(unit 1)
 				)
@@ -12518,7 +14414,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -12591,6 +14487,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 57.15 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 57.15 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 57.15 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 57.15 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "821ebb2f-f729-421c-a287-0dd7763a8a4e")
 		)
@@ -12599,7 +14539,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C11")
 					(unit 1)
 				)
@@ -12672,6 +14612,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 87.63 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1d7eaaa2-896e-4dc3-9b1f-097535d3a5f7")
 		)
@@ -12680,7 +14664,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C6")
 					(unit 1)
 				)
@@ -12751,6 +14735,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 180.34 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 180.34 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 180.34 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 180.34 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2cddd43f-a594-4af4-b2c0-a513e6cfb188")
 		)
@@ -12759,7 +14787,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R26")
 					(unit 1)
 				)
@@ -12836,7 +14864,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR020")
 					(unit 1)
 				)
@@ -12907,6 +14935,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 93.98 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 93.98 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 93.98 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 93.98 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e3861247-db17-4797-a1f4-46259c335f18")
 		)
@@ -12915,7 +14987,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J4")
 					(unit 1)
 				)
@@ -12986,6 +15058,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 38.1 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 38.1 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 38.1 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 38.1 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2faac2ca-60e8-41d2-a2cf-b8cee2b70641")
 		)
@@ -12994,7 +15110,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R27")
 					(unit 1)
 				)
@@ -13071,7 +15187,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR045")
 					(unit 1)
 				)
@@ -13142,6 +15258,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C144397"
+			(at 22.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B6B-XH-A(LF)(SN)"
+			(at 22.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 22.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 22.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15686c57-14c3-4ead-b0e6-fd06f254cd1e")
 		)
@@ -13162,7 +15322,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J2")
 					(unit 1)
 				)
@@ -13239,7 +15399,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR046")
 					(unit 1)
 				)
@@ -13316,7 +15476,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR047")
 					(unit 1)
 				)
@@ -13389,6 +15549,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 54.61 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 54.61 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 54.61 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 54.61 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b05e410-d687-41a9-a471-d02f86f5ff04")
 		)
@@ -13397,7 +15601,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C5")
 					(unit 1)
 				)
@@ -13474,7 +15678,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -13545,6 +15749,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 213.36 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 213.36 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 213.36 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 213.36 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea07cfa7-7f33-4bcd-a0fd-fc4609a764c5")
 		)
@@ -13553,7 +15801,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R23")
 					(unit 1)
 				)
@@ -13626,6 +15874,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 153.67 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 153.67 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 153.67 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 153.67 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a4f9cfa-4a9f-4f2f-bab3-7c3c751f5971")
 		)
@@ -13634,7 +15926,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C8")
 					(unit 1)
 				)
@@ -13705,6 +15997,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 22.86 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 22.86 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 22.86 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 22.86 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4ff09ec-a8d5-4bcc-9366-40a1efa3f656")
 		)
@@ -13713,7 +16049,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J6")
 					(unit 1)
 				)
@@ -13790,7 +16126,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR048")
 					(unit 1)
 				)
@@ -13867,7 +16203,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -13938,6 +16274,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 49.53 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 49.53 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 49.53 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 49.53 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d5b4b2d-1ef9-46ae-8588-3e8d55f5cdc1")
 		)
@@ -13946,7 +16326,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R13")
 					(unit 1)
 				)
@@ -14023,7 +16403,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#FLG01")
 					(unit 1)
 				)
@@ -14100,7 +16480,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR038")
 					(unit 1)
 				)
@@ -14177,7 +16557,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -14205,7 +16585,7 @@
 				)
 			)
 		)
-		(property "Value" "15k 0.1%"
+		(property "Value" "15k 1%"
 			(at 71.48 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14248,6 +16628,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17475"
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1502T5E"
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e2bbf4e1-02f8-4a98-9dda-c4dda5a44b04")
 		)
@@ -14256,7 +16680,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R4")
 					(unit 1)
 				)
@@ -14329,6 +16753,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 128.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 128.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 128.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 128.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "606ff4c3-8c90-4b0d-a1f4-984213b37a7e")
 		)
@@ -14337,7 +16805,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C15")
 					(unit 1)
 				)
@@ -14414,7 +16882,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR053")
 					(unit 1)
 				)
@@ -14485,6 +16953,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C158012"
+			(at 93.98 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B2B-XH-A(LF)(SN)"
+			(at 93.98 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 93.98 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand"
+			(at 93.98 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b371ffd7-9cae-4c68-aa49-a46dd0e83b98")
 		)
@@ -14493,7 +17005,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "J7")
 					(unit 1)
 				)
@@ -14521,7 +17033,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 152.63 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14564,6 +17076,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 144.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 144.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 144.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 144.78 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1873ee01-ea4a-4ca3-92de-640f7a3fe361")
 		)
@@ -14572,7 +17128,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R7")
 					(unit 1)
 				)
@@ -14649,7 +17205,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -14720,6 +17276,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C84256"
+			(at 172.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "NCD0805R1"
+			(at 172.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "NationStar"
+			(at 172.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 172.72 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88942c68-32a1-4d47-a3a7-dc577e219635")
 		)
@@ -14728,7 +17328,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "D3")
 					(unit 1)
 				)
@@ -14801,6 +17401,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 361.95 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 361.95 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 361.95 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 361.95 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3990b7f1-b737-4224-842c-54505d5dc99d")
 		)
@@ -14809,7 +17453,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C19")
 					(unit 1)
 				)
@@ -14886,7 +17530,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR041")
 					(unit 1)
 				)
@@ -14957,6 +17601,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C2480"
+			(at 43.18 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SS14"
+			(at 43.18 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 43.18 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 43.18 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c13ecfb-b031-41fe-b68a-42a6d1367252")
 		)
@@ -14965,7 +17653,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "D1")
 					(unit 1)
 				)
@@ -15042,7 +17730,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -15119,7 +17807,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -15190,6 +17878,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C2297"
+			(at 142.24 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0805G"
+			(at 142.24 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Hubei KENTO Elec"
+			(at 142.24 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 142.24 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d8ee7a1-282f-47c4-a649-f576aee678bb")
 		)
@@ -15198,7 +17930,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "D2")
 					(unit 1)
 				)
@@ -15269,6 +18001,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17414"
+			(at 109.22 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 109.22 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 109.22 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 109.22 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1e40e218-843d-4802-8ecd-c998d36869f4")
 		)
@@ -15277,7 +18053,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R25")
 					(unit 1)
 				)
@@ -15354,7 +18130,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -15425,6 +18201,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C17673"
+			(at 331.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F4701T5E"
+			(at 331.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 331.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 331.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac4f7542-8680-442d-be9c-16aa78873152")
 		)
@@ -15433,7 +18253,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R20")
 					(unit 1)
 				)
@@ -15461,7 +18281,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 119.61 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15504,6 +18324,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a3b5f1b-237b-4d57-97cf-83868f2d11d3")
 		)
@@ -15512,7 +18376,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R5")
 					(unit 1)
 				)
@@ -15540,7 +18404,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 0.1%"
+		(property "Value" "100k 1%"
 			(at 218.67 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15583,6 +18447,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C149504"
+			(at 210.82 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1003T5E"
+			(at 210.82 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 210.82 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c274b8c-0d5c-4686-91ae-b2283a79badb")
 		)
@@ -15591,7 +18499,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "R11")
 					(unit 1)
 				)
@@ -15668,7 +18576,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#FLG03")
 					(unit 1)
 				)
@@ -15741,6 +18649,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 128.27 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 128.27 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 128.27 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 128.27 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73559074-9aee-46b5-9fab-2b5b5e90efb1")
 		)
@@ -15749,7 +18701,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C12")
 					(unit 1)
 				)
@@ -15826,7 +18778,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -15903,7 +18855,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR034")
 					(unit 1)
 				)
@@ -15980,7 +18932,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -16053,6 +19005,50 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "JLCPCB"
+			(at 186.69 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "52ee7718-1e09-4d48-9b36-3aa99f258289")
 		)
@@ -16061,7 +19057,7 @@
 		)
 		(instances
 			(project "PDBSensorBoard"
-				(path "/ad7b73b4-4da7-46d0-8912-724b7d88f2fd"
+				(path "/7b68e0f2-ed44-4832-ad37-aafb435f4004"
 					(reference "C9")
 					(unit 1)
 				)
@@ -16073,4 +19069,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

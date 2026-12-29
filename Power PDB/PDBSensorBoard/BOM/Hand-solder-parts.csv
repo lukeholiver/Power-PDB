@@ -1,0 +1,11 @@
+Qty per board,Part number,Manufacturer,LCSC,Where,What it is
+1,2.54-1*2PFemale,BOOMELE,C49661,J1,"5V input, 1x2 2.54mm female header (same part as PDB J8)"
+1,B6B-XH-A(LF)(SN),JST,C144397,J2,6-pin voltage sense connector
+6,B2B-XH-A(LF)(SN),JST,C158012,J3-J8,2-pin thermistor connectors
+2,HC-PM254-8.5H-1x22PZ,HCTL,C41376161,U4,"1x22 female headers, 2.54mm (DevKit plugs in)"
+1,XHP-6,JST,C144405,cable for J2,6-pin plug housing
+6,XHP-2,JST,C144401,cables for J3-J8,2-pin plug housings
+25,SXH-001T-P0.6,JST,C140573,all XH cables,"Crimp contacts, 22-28 AWG (18 needed + spares)"
+6,MF52D 103F3950-100,,C394024,T1-T6,"10k 1% NTC, B=3950; add wire and insulate"
+6,RJ14-0.25W-10kOhm-F,,C56120179,"sense wires, PDB end",10k 1% 1/4W axial; any equivalent works
+2,Male-to-male jumper wire,any,,PDB J8 to J1,5V and GND; keep short and secure against vibration
