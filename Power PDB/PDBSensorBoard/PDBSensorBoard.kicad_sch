@@ -3685,7 +3685,7 @@
 		)
 		(uuid "422cac31-d548-4f25-b5b4-de05ec02c84a")
 	)
-	(text "Drivetrain CH pad"
+	(text "Digging motor CH pad"
 		(exclude_from_sim no)
 		(at 147.32 135.89 0)
 		(effects
@@ -3707,7 +3707,7 @@
 		)
 		(uuid "617376e0-05e1-4207-bf21-6144609e2bc2")
 	)
-	(text "Digging motor CH pad"
+	(text "5V #2 (TP14)"
 		(exclude_from_sim no)
 		(at 81.28 135.89 0)
 		(effects
@@ -3773,7 +3773,7 @@
 		)
 		(uuid "a690a082-f85b-4567-9b87-82f614b2a852")
 	)
-	(text "+BAT (TP1)"
+	(text "5V #1 (TP13)"
 		(exclude_from_sim no)
 		(at 48.26 135.89 0)
 		(effects
@@ -3795,7 +3795,7 @@
 		)
 		(uuid "b56b9478-0aac-42e7-84a1-deaef18a1462")
 	)
-	(text "5V #2 (TP14)"
+	(text "Drivetrain CH pad"
 		(exclude_from_sim no)
 		(at 213.36 135.89 0)
 		(effects
@@ -3872,7 +3872,7 @@
 		)
 		(uuid "fc34d033-f55b-4c67-b555-1d52e32f6c6a")
 	)
-	(text "5V #1 (TP13)"
+	(text "12V (TP12)"
 		(exclude_from_sim no)
 		(at 180.34 135.89 0)
 		(effects
@@ -3894,7 +3894,7 @@
 		)
 		(uuid "fdd92db9-34cd-4c2e-b09c-8525cb69b15e")
 	)
-	(text "12V (TP12)"
+	(text "+BAT (TP1)"
 		(exclude_from_sim no)
 		(at 114.3 135.89 0)
 		(effects
@@ -5928,7 +5928,7 @@
 		(uuid "2ce93c8c-fa7f-40c8-bd7d-3ddcbd48eac6")
 	)
 	(label "T_AIR"
-		(at 355.6 180.34 180)
+		(at 355.6 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5938,7 +5938,7 @@
 		(uuid "2f211b28-563a-469c-b56e-d515f232177f")
 	)
 	(label "V_5V2"
-		(at 355.6 116.84 180)
+		(at 355.6 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5948,7 +5948,7 @@
 		(uuid "2f6171b4-20c5-4932-8cc5-12cba2db6bbb")
 	)
 	(label "V_12V"
-		(at 123.19 147.32 0)
+		(at 189.23 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5958,7 +5958,7 @@
 		(uuid "3ef61723-f830-4cb9-bf50-14b3a184ef70")
 	)
 	(label "T_WAGO"
-		(at 355.6 172.72 180)
+		(at 355.6 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5968,7 +5968,7 @@
 		(uuid "483e1559-71c9-43a9-9e49-5f9441b79b30")
 	)
 	(label "T_LUGS"
-		(at 355.6 175.26 180)
+		(at 355.6 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6008,7 +6008,7 @@
 		(uuid "65bcd034-a857-43d7-b218-3be290f378cb")
 	)
 	(label "V_BAT"
-		(at 355.6 55.88 180)
+		(at 355.6 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6018,7 +6018,7 @@
 		(uuid "680be204-459d-4e1c-8aa0-58148d6cc876")
 	)
 	(label "V_5V1"
-		(at 189.23 147.32 0)
+		(at 57.15 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6048,7 +6048,7 @@
 		(uuid "7698fbf4-5465-4366-842f-24587ebe198b")
 	)
 	(label "V_DRIVE"
-		(at 156.21 147.32 0)
+		(at 222.25 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6058,7 +6058,7 @@
 		(uuid "7d774b1d-8a1c-4de1-89b8-4034c16e3c68")
 	)
 	(label "T_FUSE"
-		(at 355.6 121.92 180)
+		(at 355.6 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6068,7 +6068,7 @@
 		(uuid "7f9ac52c-b2e7-4788-b527-712d35ea376b")
 	)
 	(label "V_5V2"
-		(at 222.25 147.32 0)
+		(at 90.17 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6078,7 +6078,7 @@
 		(uuid "82140bac-69af-4595-af50-fd2a9ebe20fc")
 	)
 	(label "T_POUR"
-		(at 355.6 119.38 180)
+		(at 355.6 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6118,7 +6118,7 @@
 		(uuid "a7c8e975-0e99-4488-bd18-39afe66bb657")
 	)
 	(label "V_DRIVE"
-		(at 355.6 60.96 180)
+		(at 355.6 177.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6128,7 +6128,7 @@
 		(uuid "b15b8d99-cb50-4c64-adeb-07565caaeeb5")
 	)
 	(label "V_DIG"
-		(at 90.17 147.32 0)
+		(at 156.21 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6138,7 +6138,7 @@
 		(uuid "bd7ce5b6-b61a-4bff-8dc1-31f674a97891")
 	)
 	(label "V_DIG"
-		(at 355.6 58.42 180)
+		(at 355.6 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6158,7 +6158,7 @@
 		(uuid "c86e20b1-630c-4b32-8a72-0ea70bb554fc")
 	)
 	(label "V_12V"
-		(at 355.6 63.5 180)
+		(at 355.6 180.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6198,7 +6198,7 @@
 		(uuid "eb5251c9-86b0-4d70-85ad-cd7d973997b8")
 	)
 	(label "V_BAT"
-		(at 57.15 147.32 0)
+		(at 123.19 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6208,7 +6208,7 @@
 		(uuid "eb560d37-10b0-4034-986e-cdff030f12dd")
 	)
 	(label "T_BUCK"
-		(at 355.6 177.8 180)
+		(at 355.6 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6228,7 +6228,7 @@
 		(uuid "f01c0585-a4da-49f1-ab7a-2d202eda69e6")
 	)
 	(label "V_5V1"
-		(at 355.6 114.3 180)
+		(at 355.6 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
