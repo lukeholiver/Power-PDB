@@ -5247,16 +5247,6 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 189.23) (xy 344.17 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34d3d352-7f06-4279-9a59-0440476c19b5")
-	)
-	(wire
-		(pts
 			(xy 55.88 152.4) (xy 55.88 154.94)
 		)
 		(stroke
@@ -5887,7 +5877,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 53.34) (xy 320.04 53.34)
+			(xy 317.5 53.34) (xy 344.17 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6267,7 +6257,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 121.92) (xy 320.04 121.92)
+			(xy 317.5 121.92) (xy 344.17 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6367,7 +6357,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 189.23) (xy 320.04 189.23)
+			(xy 317.5 189.23) (xy 344.17 189.23)
 		)
 		(stroke
 			(width 0)
@@ -6414,16 +6404,6 @@
 			(type default)
 		)
 		(uuid "a828e448-938d-4f87-ae62-09831f8d2a04")
-	)
-	(wire
-		(pts
-			(xy 327.66 121.92) (xy 344.17 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9b2d788-75ba-4021-902d-50f7ab939fa8")
 	)
 	(wire
 		(pts
@@ -7134,16 +7114,6 @@
 			(type default)
 		)
 		(uuid "f05c380c-836f-49e4-b2c1-079dde57ccb5")
-	)
-	(wire
-		(pts
-			(xy 327.66 53.34) (xy 344.17 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2d36070-6a87-426f-b188-a44e5da945d7")
 	)
 	(wire
 		(pts
@@ -9343,7 +9313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12e14096-dbe4-4370-8e48-498ce28c2dac")
-		(property "Reference" "C26"
+		(property "Reference" "C25"
 			(at 291.846 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9471,7 +9441,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "C26")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -9567,7 +9537,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "153fff68-0fd0-4618-88b1-fe2aea715141")
-		(property "Reference" "C28"
+		(property "Reference" "C27"
 			(at 324.866 181.102 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9697,7 +9667,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "C28")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -10305,7 +10275,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d63b0ef-866f-4028-beed-0d37ef5ccd35")
-		(property "Reference" "R17"
+		(property "Reference" "R14"
 			(at 135.89 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10413,7 +10383,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R17")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -10507,7 +10477,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2130c2f3-b504-4185-843c-5e33ed3b19f0")
-		(property "Reference" "R16"
+		(property "Reference" "R13"
 			(at 135.89 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10615,7 +10585,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R16")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -10711,7 +10681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21e12863-7f0a-4c6a-b1d6-7db3f0933243")
-		(property "Reference" "R14"
+		(property "Reference" "R11"
 			(at 88.9 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10819,7 +10789,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R14")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -10951,7 +10921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "244369a2-d286-43a1-92b7-a32654f5422e")
-		(property "Reference" "R18"
+		(property "Reference" "R15"
 			(at 355.2825 28.2576 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11059,7 +11029,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R18")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -11569,7 +11539,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2e14cc7e-2a12-43ba-b1ad-ef41fb1d0792")
-		(property "Reference" "R13"
+		(property "Reference" "R10"
 			(at 88.9 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11677,7 +11647,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R13")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12217,7 +12187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38169ae1-a5f0-4cf5-85c6-4c4a623fe3ce")
-		(property "Reference" "R11"
+		(property "Reference" "R8"
 			(at 40.64 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12325,7 +12295,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R11")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -12421,7 +12391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c45d606-54a6-43b5-a545-454966765b51")
-		(property "Reference" "C25"
+		(property "Reference" "C24"
 			(at 257.81 195.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12551,7 +12521,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "C25")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -13389,151 +13359,6 @@
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 323.85 189.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "50bc1829-9145-4c02-9c6d-b082c33ee65f")
-		(property "Reference" "R9"
-			(at 323.85 192.024 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9"
-			(at 323.85 194.056 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 323.85 187.452 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 323.85 189.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 323.85 189.23 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F499JT5E"
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly" "JLCPCB"
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17720"
-			(at 323.85 189.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c88b8775-c9c9-4856-b8bc-fb51ffddc4b5")
-		)
-		(pin "2"
-			(uuid "69120500-2952-422b-b490-9d524d9de5fb")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -15701,7 +15526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "693b6d10-0a40-4add-b398-82d62f46b44f")
-		(property "Reference" "R15"
+		(property "Reference" "R12"
 			(at 88.9 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15809,7 +15634,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R15")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -15905,7 +15730,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ccf7c79-a3b1-4375-8e64-be08d762490c")
-		(property "Reference" "R4"
+		(property "Reference" "R3"
 			(at 300.99 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16035,7 +15860,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R4")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -16163,7 +15988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d1df30f-c34f-4f3f-8719-ecc62155ccc6")
-		(property "Reference" "R5"
+		(property "Reference" "R4"
 			(at 313.69 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16291,7 +16116,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R5")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -16602,7 +16427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7964b473-67d4-4c6b-8aa7-d1c48d34bcec")
-		(property "Reference" "J12"
+		(property "Reference" "J2"
 			(at 77.47 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16730,7 +16555,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "J12")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -17245,7 +17070,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8113d360-7241-4625-ae16-514b1f872888")
-		(property "Reference" "C27"
+		(property "Reference" "C26"
 			(at 313.69 180.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17375,7 +17200,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "C27")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -17541,7 +17366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83ede639-9ac4-4ace-8c19-6663b81c2385")
-		(property "Reference" "R7"
+		(property "Reference" "R5"
 			(at 300.99 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17671,7 +17496,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R7")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -18193,151 +18018,6 @@
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 323.85 53.34 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e66ea07-1e0b-4cdc-bb0b-eeb8b20ee697")
-		(property "Reference" "R3"
-			(at 323.85 56.134 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9"
-			(at 323.85 58.166 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 323.85 51.562 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 323.85 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 323.85 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F499JT5E"
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly" "JLCPCB"
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17720"
-			(at 323.85 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8c7d99e4-2efb-460c-8b7d-e94ca7ba1b42")
-		)
-		(pin "2"
-			(uuid "c2c765d6-dd30-406b-bc70-49ae6b707108")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -19458,7 +19138,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a41d3d1a-aaf6-4df5-90cb-71543308817c")
-		(property "Reference" "C29"
+		(property "Reference" "C28"
 			(at 335.026 167.132 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19588,7 +19268,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "C29")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -20148,7 +19828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9dfa11d-8047-436a-b006-d99009afcfc1")
-		(property "Reference" "R12"
+		(property "Reference" "R9"
 			(at 40.64 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20256,7 +19936,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R12")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -21177,7 +20857,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c150db8e-7132-45e3-81fe-388758f09011")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 313.69 192.024 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21305,7 +20985,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -21743,151 +21423,6 @@
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
 					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 323.85 121.92 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d090d158-d562-4f55-b735-85222d776c3c")
-		(property "Reference" "R6"
-			(at 323.85 124.714 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "49.9"
-			(at 323.85 126.746 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 323.85 120.142 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 323.85 121.92 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 323.85 121.92 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0805W8F499JT5E"
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Assembly" "JLCPCB"
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL"
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17720"
-			(at 323.85 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "599b3af0-b44a-416b-83b6-2402a76e35f3")
-		)
-		(pin "2"
-			(uuid "910b642d-8284-4105-83d0-1f399ebce380")
-		)
-		(instances
-			(project "Power PDB"
-				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -22465,7 +22000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d718bcfe-00da-4fb3-b494-8873fe97d0f1")
-		(property "Reference" "R20"
+		(property "Reference" "R17"
 			(at 355.2825 164.1476 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22573,7 +22108,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R20")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -22590,7 +22125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "da0d7b4a-2eb8-4a9e-aa82-cd90be47fa97")
-		(property "Reference" "R19"
+		(property "Reference" "R16"
 			(at 355.2825 96.8376 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22698,7 +22233,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R19")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -22852,7 +22387,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc90dcd3-8545-4125-bcd9-19a7d0c45c47")
-		(property "Reference" "R10"
+		(property "Reference" "R7"
 			(at 40.64 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22960,7 +22495,7 @@
 		(instances
 			(project "Power PDB"
 				(path "/7a93adde-8673-4363-b5b4-2880a79302c0"
-					(reference "R10")
+					(reference "R7")
 					(unit 1)
 				)
 			)
